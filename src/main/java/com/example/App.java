@@ -6,6 +6,6 @@ public class App {
     }
 
     public static String welcomeMessage(String name) {
-        return "Welcome back, " + name + "!";
+        return "Welcome again, " + name + "!";
     }
 }

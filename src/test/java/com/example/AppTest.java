@@ -6,7 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 
 class AppTest {
     @Test
-    void greetingReturnsMessageWithName() {
-        assertEquals("Welcome, Git!", App.greeting("Git"));
+    void welcomeMessageReturnsMessageWithName() {
+        assertEquals("Welcome, Git!", App.welcomeMessage("Git"));
     }
 }
